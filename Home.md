@@ -19,7 +19,7 @@ A module to add a collection of potions. They can be consumed to provide various
    [Common Issues](Common-Issues)
    </td>
    <td>
-   ![An image of a Test Plan](http://i.imgur.com/iq9bKRu.png)  
+  [![An image of a Test Plan](http://i.imgur.com/iq9bKRu.png)](https://commons.wikimedia.org/wiki/File:Wikiversity-Mooc-Icon-Script.svg)  
    [Test Plan](Test-Plan)
    </tr>
    </table>
