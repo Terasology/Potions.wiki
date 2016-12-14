@@ -18,5 +18,8 @@ A module to add a collection of potions. They can be consumed to provide various
    ![An image of an Q&A page](https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/CommonIssuesIcon.png)
    [Common Issues](Common-Issues)
    </td>
+   <td>
+   ![An image of a Test Plan](http://i.imgur.com/iq9bKRu.png)  
+   [Test Plan](Test-Plan)
    </tr>
    </table>
