@@ -6,7 +6,7 @@ The original design is created by [Trekmarvel](https://github.com/Trekmarvel), a
 
 Here's an example that I made using this template.
 
-[[images/examplePotion.PNG]]
+[[https://github.com/smsunarto/Teracodex/wiki/images/examplePotion.PNG]]
 
 # Usage
 ---
