@@ -18,4 +18,7 @@
 * [Common Issues](Common-Issues)
 
 ***
+* [Potions Design Template](Potions-Design-Template]
+
+***
 * [Test Plan](Test-Plan)
