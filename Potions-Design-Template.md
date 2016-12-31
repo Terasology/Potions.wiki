@@ -11,8 +11,11 @@ Here's an example that I made using this template.
 # Usage
 ---
 There is 3 image layers, and 1 hue adjustment layer for each layer.
+
 1. Tag | The small piece of paper you see around the neck of the bottle
+
 2. Liquid | The liquid inside the bottle
+
 3. Base | The bottle itself.
 
 You can easily change the colors of those individual things by sliding the slider of the Hue adjustment layer by clicking the adjustment layer and opening the properties dialog for the layer.
