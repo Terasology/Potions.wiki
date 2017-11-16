@@ -6,14 +6,14 @@ Some potions don't work for varied reasons. They are marked.
 
 ___
 
-##Setup Test
+## Setup Test
 1. Download or update the Potions Module
 2. Create a new world with only Potions and it's dependencies activated
 3. Check that the world is created and loads without crashes or hanging
 
 ___
 
-##Potion Tests
+## Potion Tests
 Each potion has a subtly different test procedure but the majority is the same. In the below plan see the **potion's specific section** for it's **Pre-Use** and **Post-Use** steps.  
 A list of all potion names can be found in the source(TODO LINKY) and in game by running the command `search Potions`
 
@@ -26,7 +26,7 @@ A list of all potion names can be found in the source(TODO LINKY) and in game by
 7. Verify the use sound is played
 8. Perform the *Post-Use* steps (See that potion's specific section)
 
-###AllSpeedPotion (Potion not working)
+### AllSpeedPotion (Potion not working)
 
 ***Pre-Use***  
 
@@ -37,7 +37,7 @@ A list of all potion names can be found in the source(TODO LINKY) and in game by
 1. Verify that the Jump Speed, Swim Speed and Walk Speed have doubled
 2. Verify that the effects last for 10 seconds
 
-###CombatPotion (Potion not working)
+### CombatPotion (Potion not working)
 Physical Damage Resistence & Walk Speed
 
 ***Pre-Use***
@@ -56,13 +56,13 @@ Physical Damage Resistence & Walk Speed
 3. Walk off the pillar and veirfy it damages 
 4. Verify it lasts for 15 seconds
 
-###CureAllPotion (Untestable)
+### CureAllPotion (Untestable)
 Requires an ailment
 
-###CurePoisonPotion (Untestable)
+### CurePoisonPotion (Untestable)
 Requires poison
 
-###DoubleJumpPotion
+### DoubleJumpPotion
 
 ***Pre-Use***
 
@@ -76,9 +76,9 @@ Requires poison
 3. Verify a third mid air jump doesn't suceed
 3. Verify it lasts for 15 seconds
 
-###ExplosivePotion (Potion not working)
+### ExplosivePotion (Potion not working)
 
-###GluePotion
+### GluePotion
 
 ***Pre-Use***
 
@@ -90,7 +90,7 @@ Requires poison
 2. Verify there is a sound played (TODO: Check this is intended)
 3. Verify it lasts for 15 seconds
 
-###HarmPotion
+### HarmPotion
 
 ***Pre-Use***
 
@@ -102,7 +102,7 @@ Requires poison
 
 1. Use `showHealth` and check your health has gone down by 4 points
 
-###HealPotion
+### HealPotion
 
 ***Pre-Use***
 
@@ -115,7 +115,7 @@ Requires poison
 
 1. Use `showHealth` and check your health has gone up by 20 points
 
-###HealthBoostPotion (Potion not working)
+### HealthBoostPotion (Potion not working)
 Health Max
 
 ***Pre-Use***
@@ -127,10 +127,10 @@ Health Max
 1. Use `showHealth` and check your max health has increased by 50%
 2. Verify the effect ends after 30 seconds
 
-###ItemUseSpeed (Untestable)
+### ItemUseSpeed (Untestable)
 Item speed effects negligable
 
-###JumpSpeedPotion (Potion not working)
+### JumpSpeedPotion (Potion not working)
 Jump Speed
 
 ***Pre-Use***
@@ -142,7 +142,7 @@ Jump Speed
 1. Press space to jump and verify the speed has doubled
 2. Verify the effect lasts 10 seconds
 
-###MobilityPotion (Partially Untestable & Partially not working)
+### MobilityPotion (Partially Untestable & Partially not working)
 Item Use Speed  
 Walk, Swim and Jump Speeds
 
@@ -158,10 +158,10 @@ Walk, Swim and Jump Speeds
 3. Verify the second jump suceeds but a third fails
 4. Verify the effect lasts for 15 seconds
 
-###PoisonPotion (Potion not working)
+### PoisonPotion (Potion not working)
 Poison
 
-###RagePotion (Potion not working)
+### RagePotion (Potion not working)
 Jump, Swim & Walk Speeds and Poison
 
 ***Pre-Use***  
@@ -173,13 +173,13 @@ Jump, Swim & Walk Speeds and Poison
 1. Verify that the Jump Speed, Swim Speed and Walk Speed have doubled
 2. Verify that the effects last for 15 seconds
 
-###RegenPotion (Potion not working)
+### RegenPotion (Potion not working)
 Regen Rate
 
-###ResistPhysicalPotion (Potion not working)
+### ResistPhysicalPotion (Potion not working)
 Resist Physical Damage
 
-###SlowWalkPotion (Potion not working)
+### SlowWalkPotion (Potion not working)
 Walk Speed
 
 ***Pre-Use***
@@ -191,7 +191,7 @@ Walk Speed
 1. Verify the Walk Speed is halved
 2. Verify the effect lasts for 10 seconds
 
-###SwimSpeedPotion (Potion not working)
+### SwimSpeedPotion (Potion not working)
 Swim Speed
 
 ***Pre-Use***
@@ -203,7 +203,7 @@ Swim Speed
 1. Verify the Swim Speed has doubled
 2. Verify it lasts for 10 seconds
 
-###UltimatePotion (Partially not working)
+### UltimatePotion (Partially not working)
 Walk Speed
 
 ***Pre-Use***
