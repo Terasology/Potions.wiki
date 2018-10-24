@@ -1,10 +1,4 @@
-Step 1) Verify that you either have a version of Terasology that contains all modules (Omega installer) or have the "Potions" Module installed as well as all of the modules that Potions is dependent on.
-AlterationEffects
-Core
-Durability
-Fluid
-InGameHelpAPI
-engine
+Step 1) Verify that you either have a version of Terasology that contains all modules (Omega installer) or have the "Potions" Module installed as well as all of the modules that Potions is dependent on. (AlterationEffects, Core, Durability, Fluid, InGameHelpAPI, engine)
 
 Step 2) Open Terasology, click "Singleplayer", click "Create", and then click "Advanced" to activate modules
 
