@@ -10,6 +10,8 @@
 
 ***
 * [Developer Guide](Developer-Guide)
+   * [Creating a Potion](Creating-a-potion)
+   * [Creating a Container](Creating-a-container)
    * [Compilation](Compilation)
    * [Module API](Module-API)
    * [Contributing to the wiki](Contributing-to-the-wiki)
