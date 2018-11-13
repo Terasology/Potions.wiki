@@ -1,4 +1,4 @@
-#Installing All Dependent Modules
+# Installing All Dependent Modules
 
 Step 1) Verify that you either have a version of Terasology that contains all modules (Omega installer) or have the "Potions" Module installed as well as all of the modules that Potions is dependent on. (AlterationEffects, Core, Durability, Fluid, InGameHelpAPI, engine)
 
