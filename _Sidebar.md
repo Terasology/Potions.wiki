@@ -3,7 +3,7 @@
 ***
 
 * [User Guide](User-Guide)
-  * [How to install](How-To-Install)
+  * [How to install and get potions](How-To-Install)
   * [Tutorial](Tutorial)
      * [Instructions](Tutorial-Instructions)
 
